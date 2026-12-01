@@ -1,6 +1,17 @@
 ---
 name: explorable-design
-description: Design, build or review an explorable — any explanation where the reader changes a model and watches what follows. Use it whenever someone wants a system, algorithm, simulation, mechanism, policy or quantitative argument explained interactively, asks for an interactive diagram, figure, chart or demo, a reactive document, a simulation for teaching, a microworld or learning environment, a notation or representation designed, or says "make this interactive", "let them play with it", "show what happens when", "help people get an intuition for"; and whenever such a page is being reviewed or improved. Trigger on the situation, not the word: the sources this is built from rarely say "explorable". Hand off to the dataviz skill when the request is a chart of data with no model behind it.
+description: >-
+  Design, build or review an explorable — any explanation where the reader
+  changes a model and watches what follows. Use it whenever someone wants a
+  system, algorithm, simulation, mechanism, policy or quantitative argument
+  explained interactively, asks for an interactive diagram, figure, chart or
+  demo, a reactive document, a simulation for teaching, a microworld or
+  learning environment, a notation or representation designed, or says "make
+  this interactive", "let them play with it", "show what happens when",
+  "help people get an intuition for"; and whenever such a page is being
+  reviewed or improved. Trigger on the situation, not the word: the sources
+  this is built from rarely say "explorable". Hand off to the dataviz skill
+  when the request is a chart of data with no model behind it.
 ---
 
 # Explorable design
