@@ -1,7 +1,7 @@
 {
   "name": "explorable-design",
   "displayName": "Explorable Design",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Design, build or review explorables: explanations where the reader changes a simulation and watches what follows. Distilled from Bret Victor, Seymour Papert, Michael Nielsen, Dynamicland and Google's and Material's data-visualization guidance.",
   "author": {
     "name": "Phil Wagner",

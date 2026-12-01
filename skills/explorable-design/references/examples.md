@@ -40,15 +40,13 @@ sources: the principles cite the digests.
 - [Parable of the Polygons](https://ncase.me/polygons/) (Case);
   [Distill](https://distill.pub); [Amit Patel](https://www.redblobgames.com);
   [Jack Schaedler](https://jackschaedler.github.io);
-  [Observable](https://observablehq.com); [Nextjournal](https://nextjournal.com):
-  the "pedagogical" explorables the 2024 postscript distinguishes from the
-  argument form.
+  [Observable](https://observablehq.com); [Nextjournal](https://nextjournal.com).
 - Resnick's Game of Life explorable on emergence,
   [Exploring Emergence](https://web.archive.org/web/20251213114741/http://www.playfulinvention.com/emergence/)
   (1996); [PLATO](https://en.wikipedia.org/wiki/PLATO_(computer_system))
   (1960); Karl Sims's museum pieces, such as the
   [Reaction-Diffusion Media Wall](http://www.karlsims.com/rd-exhibit.html);
-  the FiveThirtyEight / Marshall Project parole explorable,
+  the FiveThirtyEight parole explorable,
   [Should Prison Sentences Be Based On Crimes That Haven't Been Committed Yet?](https://web.archive.org/web/20150804195209/http://fivethirtyeight.com/features/prison-reform-risk-assessment/)
   (2015); [A Slower Speed of Light](http://gamelab.mit.edu/games/a-slower-speed-of-light/);
   [PhET simulations](https://phet.colorado.edu).
@@ -65,3 +63,23 @@ sources: the principles cite the digests.
   Programming's great works).
 - [Dynamicland](https://dynamicland.org) / Realtalk: the argument form taken
   off the screen.
+
+## Sources
+- [Ten Brighter Ideas](https://worrydream.com/TenBrighterIdeas/)
+- [Scrubbing Calculator](https://worrydream.com/ScrubbingCalculator/)
+- [Parable of the Polygons](https://ncase.me/polygons/)
+- [PhET: Calculus Grapher](https://phet.colorado.edu/en/simulations/calculus-grapher)
+- [A Slower Speed of Light](https://gamelab.mit.edu/games/a-slower-speed-of-light/)
+- [Mitchel Resnick, MIT Media Lab](https://www.media.mit.edu/people/mres/overview/)
+- [FiveThirtyEight data](https://data.fivethirtyeight.com/)
+- [Distill: Understanding Graph Neural Networks](https://distill.pub/2021/understanding-gnns/)
+- [Observable](https://observablehq.com/)
+- [Nextjournal](https://nextjournal.com/)
+- [Red Blob Games](https://www.redblobgames.com/)
+- [Jack Schaedler](https://jackschaedler.github.io/)
+- [Karl Sims](https://www.karlsims.com/)
+- [Resnick, Learning About Life](https://web.media.mit.edu/~mres/papers/ALife/ALife.html)
+- [PLATO](https://en.wikipedia.org/wiki/PLATO_(computer_system))
+- [Computer Programming for Everybody](https://www.python.org/doc/essays/cp4e/)
+- [Steven Wittens, Tools for Thought (slides)](https://acko.net/files/gltalks/toolsforthought/#31)
+- [Euclid: Level 1](https://euclid.findell.org/Level1/)
