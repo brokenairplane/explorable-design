@@ -3,7 +3,7 @@
 One question per principle, in the order a build meets them.
 Generated from `principles.yaml`; each item names the principle whose `check` it is.
 
-## Before any widget: the model and the variables
+## Before any widget: the system and the variables
 
 - [ ] Name one thing the reader can see here that they could not see on paper. If there is none, why is this interactive? (`representation-is-the-understanding`)
 - [ ] Which representation is this built on: the one in the textbook, or the one an expert draws on a napkin? (`reify-the-hidden-representation`)
@@ -12,12 +12,12 @@ Generated from `principles.yaml`; each item names the principle whose `check` it
 - [ ] What is the object here, and can the reader be it? What does it know, and what can it be told? (`object-to-think-with`)
 - [ ] Cover the legend and the prose: can the reader still tell what every number and control means? (`notation-is-an-interface`)
 - [ ] Which controls change the rules, which change the input, and which move through time? Is any of the three missing? (`name-the-anatomy`)
-- [ ] Pick a number in the argument: can the reader see how it was computed, change what it depends on, and see the argument change? (`a-model-behind-every-number`)
+- [ ] Pick a number in the argument: can the reader see how it was computed, change what it depends on, and see the argument change? (`a-calculation-behind-every-number`)
 - [ ] What is the simplest version of this, and does the reader meet it first? What is the one thing that changes next? (`simplest-thing-first-then-iterate`)
 - [ ] What can a newcomer do in the first minute, and what would still reward an expert an hour in, on the same page? (`one-world-for-novice-and-expert`)
 - [ ] What is deliberately not in this world? What is there to discover inside it? Can the reader get back to the start in one gesture? (`bounded-rich-safe`)
 - [ ] List the nouns in the explanation: which have no visible thing on the page? (`thingify-the-invisible`)
-- [ ] Can the reader work out what the model will do by imagining being the object? Is that the same rule the code runs? (`identity-and-metaphor`)
+- [ ] Can the reader work out what the simulation will do by imagining being the object? Is that the same rule the code runs? (`identity-and-metaphor`)
 
 ## Laying out the ladder
 
@@ -36,7 +36,7 @@ Generated from `principles.yaml`; each item names the principle whose `check` it
 - [ ] For the main result, can the reader see the values it was computed from, and what it is being compared to? (`show-the-data-and-the-comparisons`)
 - [ ] Do anything: did something visible change? Is there a setting whose current value is not on screen? (`no-hidden-state`)
 - [ ] Can the reader see the state at any step, and the whole process at once? (`show-the-steps`)
-- [ ] Where does each pixel come from: a run of the model, or a formula about the model? Could the reader discover the formula is approximate? (`simulate-the-actual-thing`)
+- [ ] Where does each pixel come from: a run of the simulation, or a formula about the simulation? Could the reader discover the formula is approximate? (`simulate-the-actual-thing`)
 - [ ] Read the page without touching it: is the explanation complete? Is anything shouting? (`reads-as-normal-text`)
 - [ ] For each adjustable value: where, before this point, did the reader learn what it is? (`adjust-only-what-is-understood`)
 - [ ] Which controls could be handles on the picture instead? Can the reader pan or zoom into nothing? (`direct-manipulation-on-the-picture`)
@@ -51,8 +51,8 @@ Generated from `principles.yaml`; each item names the principle whose `check` it
 - [ ] What does the reader have to work out here that the page does not tell them? Has any hint removed it? (`keep-the-challenge`)
 - [ ] Can the reader make a mess, see it, understand it and recover? Or is the wrong path blocked? (`errors-are-fixable`)
 - [ ] Where could a reader enter this page other than the top? What could a reader do with half of it? (`the-reader-takes-charge`)
-- [ ] Where does the model contradict common sense, and what does the page do about it other than assert? (`manipulate-intuition-do-not-override-it`)
-- [ ] What wrong models will readers bring, which case makes each one predict wrongly, and does the page ask for the prediction before showing the result? (`ask-for-the-prediction-first`)
+- [ ] Where does the simulation contradict common sense, and what does the page do about it other than assert? (`manipulate-intuition-do-not-override-it`)
+- [ ] What wrong mental models will readers bring, which case makes each one predict wrongly, and does the page ask for the prediction before showing the result? (`ask-for-the-prediction-first`)
 - [ ] What can the reader take away from this page, and could someone else pick it up where they left it? (`the-product-belongs-to-the-reader`)
 - [ ] Can a reader who never reads the formula still understand this? Can a reader who never touches the controls? (`more-than-one-way`)
 

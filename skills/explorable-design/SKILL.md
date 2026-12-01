@@ -1,6 +1,17 @@
 ---
 name: explorable-design
-description: Design, build or review an explorable — any explanation where the reader changes a model and watches what follows. Use it whenever someone wants a system, algorithm, simulation, mechanism, policy or quantitative argument explained interactively, asks for an interactive diagram, figure, chart or demo, a reactive document, a simulation for teaching, a microworld or learning environment, a notation or representation designed, or says "make this interactive", "let them play with it", "show what happens when", "help people get an intuition for"; and whenever such a page is being reviewed or improved. Trigger on the situation, not the word: the sources this is built from rarely say "explorable". Hand off to the dataviz skill when the request is a chart of data with no model behind it.
+description: >-
+  Design, build or review an explorable — any explanation where the reader
+  changes a simulation and watches what follows. Use it whenever someone wants a
+  system, algorithm, simulation, mechanism, policy or quantitative argument
+  explained interactively, asks for an interactive diagram, figure, chart or
+  demo, a reactive document, a simulation for teaching, a microworld or
+  learning environment, a notation or representation designed, or says "make
+  this interactive", "let them play with it", "show what happens when",
+  "help people get an intuition for"; and whenever such a page is being
+  reviewed or improved. Trigger on the situation, not the word: the sources
+  this is built from rarely say "explorable". Hand off to the dataviz skill
+  when the request is a chart of data with no simulation behind it.
 ---
 
 # Explorable design
@@ -25,8 +36,8 @@ Work the stages in order; each names the reference to read at that point.
 pattern, failure, check, sources); read a layer when its stage
 comes up rather than the whole file.
 
-**1. Name the model and what the reader holds** (principles, Layer A and
-the "model" stage of `references/checklist.md`).
+**1. Name the system and what the reader holds** (principles, Layer A and
+the "system" stage of `references/checklist.md`).
 - Write three lines: what advances (time, steps), what rules it obeys,
   what it is fed. Each becomes a family of controls.
 - Pick the one object the reader will act on and can identify with; give
@@ -37,7 +48,7 @@ the "model" stage of `references/checklist.md`).
   textbook's symbols. Treat the subject's central principle as the
   interface: its objects are the handles, its relationship is what the
   reader watches hold or break.
-- Every number the argument asserts gets a model behind it the reader can
+- Every number the argument asserts gets a calculation behind it the reader can
   inspect and edit.
 
 **2. Lay out the ladder** (Layer B; `references/patterns.md`).
@@ -58,10 +69,10 @@ the "model" stage of `references/checklist.md`).
 - Target: a single self-contained HTML file, inline JS and SVG, no build
   step. One shared state object; every view a pure function of it;
   precompute runs so any scrub renders instantly.
-- Compute what the reader sees by running the model, never by plotting
+- Compute what the reader sees by running the simulation, never by plotting
   the formula about it, so the reader can catch the approximation and the
   tool obeys the world's arithmetic.
-- No hidden state: every action a visible effect; every value the model
+- No hidden state: every action a visible effect; every value the simulation
   computes visible where it is computed, beside what it should be compared
   to.
 - The page reads as normal text with nothing touched. Mark what is live
@@ -77,16 +88,16 @@ the "model" stage of `references/checklist.md`).
   answer. When a tester asks for the hint that gives it away, add a better
   question instead; "this is boring" is the feedback to act on.
 - Wrong states are kept, seen and fixed, never blocked or erased. Where
-  the model contradicts common sense, find the simpler case where the
+  the simulation contradicts common sense, find the simpler case where the
   reader's intuition is right and bridge from there; never put the
   intuition down with the formula.
-- Name the wrong models readers bring and open with a case that makes each
+- Name the wrong mental models readers bring and open with a case that makes each
   predict wrongly. Ask for the reader's prediction before the run and keep
   it beside the result; let them skip the question, never lock the page.
 - Admit more than one way in: the reader who reads the formula and the one
   who nudges things; the view from outside and the way inside.
 - Let the reader keep and share what they reached: state in the URL, a
-  named scenario, an exported model.
+  named scenario, an exported simulation.
 
 **5. Review** (`references/checklist.md`, then `references/anti-patterns.md`).
 - Walk the checklist in order; each item names its principle. Any "no"
@@ -103,13 +114,13 @@ the "model" stage of `references/checklist.md`).
 - Do not build a ladder that only goes up.
 - Do not remove the difficulty because it was asked for.
 - Do not mistake "an article with interactive pictures" for an argument
-  whose model the reader can rebut.
+  whose simulation the reader can rebut.
 
 `references/examples.md` lists named explorables to point at.
 
 ## Boundaries
 
-- A chart of data with no model behind it is the `dataviz` skill's job.
+- A chart of data with no simulation behind it is the `dataviz` skill's job.
 - A lesson plan or course is `k12-lesson-design` or
   `adult-learning-design`; this skill designs the artifact those may call
   for.

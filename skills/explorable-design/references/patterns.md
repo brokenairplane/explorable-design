@@ -9,8 +9,8 @@ implementation note.
 ## Reactive sentence
 **What the reader does.** Drags a number that sits inside ordinary prose;
 the dependent numbers in the same passage recompute as it moves.
-**For.** Letting a written argument carry its model; reading at several
-depths (`a-model-behind-every-number`, `reads-as-normal-text`,
+**For.** Letting a written argument carry its simulation; reading at several
+depths (`a-calculation-behind-every-number`, `reads-as-normal-text`,
 `adjust-only-what-is-understood`).
 **Implementation.** A `<span>` per bound value with `data-var` and
 `data-min/max/step`; pointer-drag changes the variable; every dependent
@@ -23,8 +23,8 @@ is; a recomputed sentence that contradicts its own grammar ("1 parks").
 ## Explainable number
 **What the reader does.** Clicks a computed number to reveal how it was
 computed and what it depends on.
-**For.** Transparency of the model; stepping down from a result to its
-calculation (`a-model-behind-every-number`,
+**For.** Transparency of the simulation; stepping down from a result to its
+calculation (`a-calculation-behind-every-number`,
 `show-the-data-and-the-comparisons`, `progressive-disclosure`).
 **Implementation.** Outputs marked distinctly from inputs (the climate
 essay uses green for inputs, blue for outputs); a click opens an inline
@@ -157,15 +157,15 @@ it; a `hover` field in the state that each view draws its own way.
 
 ## Play the object
 **What the reader does.** Acts out the object's rule (walk the square,
-be the turtle, push the ball) to predict what the model will do, then
+be the turtle, push the ball) to predict what the simulation will do, then
 runs it.
 **For.** Identification; debugging by intuition (`identity-and-metaphor`,
 `object-to-think-with`, `errors-are-fixable`).
 **Implementation.** Let the reader issue the object's own commands one at
 a time and watch each take effect; show the object's state (position,
 heading, velocity) as it goes; allow a "predict, then run" step where the
-reader places a marker before the model moves.
-**Failure.** A model whose rule differs from the one the reader is invited
+reader places a marker before the simulation moves.
+**Failure.** A simulation whose rule differs from the one the reader is invited
 to act out.
 
 ## Direct manipulation on the picture
@@ -211,9 +211,9 @@ chose; no way back after wandering.
 
 ## Snapshot and share
 **What the reader does.** Saves or shares the state they reached: the
-parameters, the view, a variant of the model.
+parameters, the view, a variant of the simulation.
 **For.** The product belonging to the reader
 (`the-product-belongs-to-the-reader`).
 **Implementation.** Serialize the state into the URL hash; a "copy link"
-control; for editable models, export the model as text.
+control; for editable simulations, export the simulation as text.
 **Failure.** Exploration that vanishes on reload.

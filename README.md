@@ -9,6 +9,9 @@ mechanism or quantitative argument interactively, or to evaluate opportunities f
 improvement with existing explorables.
 
 This work is distilled from my own work and inspired by fellow creators listed in the [Examples](skills/explorable-design/references/examples.md).
+explanations where the reader changes a simulation and watches what follows. It
+fires when you ask Claude to explain a system, algorithm, simulation,
+mechanism or quantitative argument interactively, or to review such a page.
 
 ## Install
 
@@ -27,7 +30,7 @@ file in `skills/explorable-design/references/`:
    time, then views over every value of a control, each stepping back down
    to a single case.
 3. **Build:** by default a single self-contained HTML file, with every view
-   computed by running the model.
+   computed by running the simulation.
 4. **Keep the challenge:** say what the reader has to work out, and do not
    answer it for them.
 5. **Review** against the checklist and the anti-patterns.
