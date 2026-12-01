@@ -20,8 +20,8 @@ The failures the sources name, each with the principle that prevents it.
 - **The sandbox.** Dropping the reader into a simulation with "figure it
   out yourself" (Explorable Explanations). → `the-author-holds-up-their-end`.
 - **Any article with interactive pictures.** A lesson with widgets,
-  mistaken for an argument whose model the reader can rebut (the 2024
-  postscript). → `a-model-behind-every-number`.
+  mistaken for an argument whose simulation the reader can rebut (the 2024
+  postscript). → `a-calculation-behind-every-number`.
 - **Paper on a screen.** Using the dynamic medium to reproduce the static
   representation (CDG agenda; Mindstorms ch. 1; media before content). →
   `representation-is-the-understanding`.
@@ -43,7 +43,7 @@ The failures the sources name, each with the principle that prevents it.
 - **The chart as decoration.** A truncated axis, a pie for change over
   time, motion for effect, color without a job (Google; Material). →
   `be-honest`, `purposeful-motion`, `color-with-a-job`.
-- **Force-feeding the correct theory.** Presenting the right model before
+- **Force-feeding the correct theory.** Presenting the right mental model before
   the reader has had a chance to hold a wrong one and see it fail
   (Mindstorms ch. 5, "Piaget backward"). → `simplest-thing-first-then-iterate`,
   `errors-are-fixable`.

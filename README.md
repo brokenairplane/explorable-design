@@ -1,7 +1,7 @@
 # Explorable Design
 
 A Claude Code skill for designing, building and reviewing **explorables**:
-explanations where the reader changes a model and watches what follows. It
+explanations where the reader changes a simulation and watches what follows. It
 fires when you ask Claude to explain a system, algorithm, simulation,
 mechanism or quantitative argument interactively, or to review such a page.
 
@@ -17,12 +17,12 @@ claude plugin install explorable-design@brokenairplane
 The skill walks Claude through five stages, each pointing at a reference
 file in `skills/explorable-design/references/`:
 
-1. **Name the model** and the object the reader acts on, before any widget.
+1. **Name the system** and the object the reader acts on, before any widget.
 2. **Lay out the ladder:** one concrete case first, then one control at a
    time, then views over every value of a control, each stepping back down
    to a single case.
 3. **Build:** by default a single self-contained HTML file, with every view
-   computed by running the model.
+   computed by running the simulation.
 4. **Keep the challenge:** say what the reader has to work out, and do not
    answer it for them.
 5. **Review** against the checklist and the anti-patterns.

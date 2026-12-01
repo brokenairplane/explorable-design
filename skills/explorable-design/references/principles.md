@@ -179,9 +179,9 @@ Sources: `explorable-explanations:146`, `media-for-thinking:64`, `papert-mathema
 
 ### show-the-data-and-the-comparisons
 
-**Rule.** Every quantity the model computes should be visible where it is computed, and shown against other values, not alone.
+**Rule.** Every quantity the simulation computes should be visible where it is computed, and shown against other values, not alone.
 
-**Why.** People understand what they can see; a model that hides its intermediate values makes the reader play pretend with data-phantoms. A single number without context cannot be judged; data is understood by comparison.
+**Why.** People understand what they can see; a simulation that hides its intermediate values makes the reader play pretend with data-phantoms. A single number without context cannot be judged; data is understood by comparison.
 
 **Pattern.** Show intermediate results, not only the final answer: the value at each step, the sub-total, the term that dominates. Place each value beside what it should be compared with (the other scenario, the previous value, the baseline, the range). When there are too many values to read, switch to a visualization of them rather than hiding them.
 
@@ -197,7 +197,7 @@ Sources: `learnable-programming:231`, `learnable-programming:255`, `media-for-th
 
 **Why.** An action with no visible effect teaches nothing and breeds superstition; state the reader cannot see is state the reader must imagine, which is the failure the medium exists to remove. Making something visible makes it real.
 
-**Pattern.** List every piece of state the model carries (current settings, modes, accumulated values, the phase of an animation). For each, either remove it (pass it explicitly) or draw it on screen, near the thing it affects. When a control changes something not otherwise visible, add a display for it. Never let a click, drag or keypress produce no visible change.
+**Pattern.** List every piece of state the simulation carries (current settings, modes, accumulated values, the phase of an animation). For each, either remove it (pass it explicitly) or draw it on screen, near the thing it affects. When a control changes something not otherwise visible, add a display for it. Never let a click, drag or keypress produce no visible change.
 
 **Prevents.** A mode the reader forgot they set; a control that seems to do nothing; a simulation whose "current" values live only in code.
 
@@ -221,15 +221,15 @@ Sources: `learnable-programming:147`, `learnable-programming:199`, `media-for-th
 
 ### simulate-the-actual-thing
 
-**Rule.** Compute what the reader sees from the model itself, not from a formula that summarizes it, so the representation obeys the rules of the world it stands for.
+**Rule.** Compute what the reader sees from the simulation itself, not from a formula that summarizes it, so the representation obeys the rules of the world it stands for.
 
 **Why.** A picture plotted from the closed-form answer cannot show where the answer is an approximation, cannot handle a case with no formula, and quietly breaks the reader's intuitions when the tool's arithmetic disagrees with the world's. Honesty is the first rule of any chart.
 
-**Pattern.** Drive the picture by running the model (step the equations, run the algorithm, evaluate the policy on the data) and let the picture fall out of the run. Show the formula beside it as a claim the run can test. Make sure the tool's arithmetic matches the reader's: a hundred steps of 0.1 equal ten; a bar starts at zero; nothing is rounded into a lie.
+**Pattern.** Drive the picture by running the simulation (step the equations, run the algorithm, evaluate the policy on the data) and let the picture fall out of the run. Show the formula beside it as a claim the run can test. Make sure the tool's arithmetic matches the reader's: a hundred steps of 0.1 equal ten; a bar starts at zero; nothing is rounded into a lie.
 
 **Prevents.** A chart that cannot be wrong because it draws its own conclusion; a simulation that contradicts the reader's common sense because of a shortcut.
 
-**Check.** Where does each pixel come from: a run of the model, or a formula about the model? Could the reader discover the formula is approximate?
+**Check.** Where does each pixel come from: a run of the simulation, or a formula about the simulation? Could the reader discover the formula is approximate?
 
 Sources: `explorable-explanations:142`, `simulation-practical-tool:172`, `papert-computer-criticism:227`, `google-dataviz:32`
 
@@ -237,7 +237,7 @@ Sources: `explorable-explanations:142`, `simulation-practical-tool:172`, `papert
 
 **Rule.** Guide the reader's attention to particular phenomena with prose and staged examples; a sandbox is not an explanation.
 
-**Why.** An explanation needs an author to interpret the model and provoke the questions; a widget that says "figure it out yourself" guides no attention. The distinction between an explorable and an interactive picture is the guided attention.
+**Why.** An explanation needs an author to interpret the simulation and provoke the questions; a widget that says "figure it out yourself" guides no attention. The distinction between an explorable and an interactive picture is the guided attention.
 
 **Pattern.** Write the argument as prose the reader could follow without touching anything. Place each interactive example at the point in the argument where its question arises, pre-set to the case the prose is discussing, with an instruction that says what to try and what to notice ("drag this to 8° and watch the first turn"). Offer the discovery, then the freedom.
 
@@ -253,7 +253,7 @@ Sources: `explorable-explanations:163`, `explorable-explanations:90`, `wikipedia
 
 **Why.** Readers arrive with different depths of interest: the hurried skim, the casual read, the curious adjust, the engaged devise. Forcing interaction loses the first three; interaction should be the way to go deeper, invited by a nudge, not a modal.
 
-**Pattern.** Design the static state first: what the page says when nothing is touched must be a complete, true explanation. Mark what can be touched with a quiet convention (an underline, a color) and say once what the convention means. Keep interactives in place in the flow of the argument rather than in a separate mode. Layer the page so five seconds gives the gist, a minute the shape, and an hour the model.
+**Pattern.** Design the static state first: what the page says when nothing is touched must be a complete, true explanation. Mark what can be touched with a quiet convention (an underline, a color) and say once what the convention means. Keep interactives in place in the flow of the argument rather than in a separate mode. Layer the page so five seconds gives the gist, a minute the shape, and an hour the whole simulation.
 
 **Prevents.** A page that is blank until clicked; a "start" button; controls that dominate the prose.
 
@@ -275,11 +275,11 @@ Sources: `explorable-explanations:161`, `explorable-explanations:92`, `cdg-resea
 
 Sources: `learnable-programming:369`, `learnable-programming:109`, `learnable-programming:119`
 
-### a-model-behind-every-number
+### a-calculation-behind-every-number
 
-**Rule.** Every number the argument asserts is backed by a model the reader can inspect and edit; some numbers adjust, some explain, and the reader rebuts by changing the model.
+**Rule.** Every number the argument asserts is backed by a calculation the reader can inspect and edit; some numbers adjust, some explain, and the reader rebuts by changing the simulation.
 
-**Why.** Readers should not have to believe. Claims without numbers, numbers without context and numbers without their calculation leave only rhetoric; a visible, editable model turns a proposal into one point in a space the reader can explore and argue about.
+**Why.** Readers should not have to believe. Claims without numbers, numbers without context and numbers without their calculation leave only rhetoric; a visible, editable simulation turns a proposal into one point in a space the reader can explore and argue about.
 
 **Pattern.** Distinguish inputs (the assumptions, shown as adjustable and marked one way) from outputs (the consequences, marked another way, each openable to show its calculation and the data it rests on). Recompute every dependent sentence when an input moves. State the sources of data. Make it possible for the reader to disagree with an assumption and see the argument under their assumption.
 
@@ -379,11 +379,11 @@ Sources: `mindstorms:3872`, `learnable-programming:532`, `material-dataviz:287`
 
 **Why.** The Turtle works because the reader can be it and reason from their own body; a metaphor with no computational power (a painter placing pixels) leaves all the computation outside the picture, as numbers in variables the reader cannot be.
 
-**Pattern.** Choose the object's metaphor so that the reader can answer "what would I do?" and so that doing it is the model's rule (walk in a circle: forward a little, turn a little). The rule the reader acts out should be the rule the simulation runs. Where the reader must reason about the object, "play it" should be a valid method, including for debugging.
+**Pattern.** Choose the object's metaphor so that the reader can answer "what would I do?" and so that doing it is the simulation's rule (walk in a circle: forward a little, turn a little). The rule the reader acts out should be the rule the simulation runs. Where the reader must reason about the object, "play it" should be a valid method, including for debugging.
 
-**Prevents.** A cute mascot that has nothing to do with how the model works; a metaphor that must be abandoned as soon as the reader tries to reason with it.
+**Prevents.** A cute mascot that has nothing to do with how the simulation works; a metaphor that must be abandoned as soon as the reader tries to reason with it.
 
-**Check.** Can the reader work out what the model will do by imagining being the object? Is that the same rule the code runs?
+**Check.** Can the reader work out what the simulation will do by imagining being the object? Is that the same rule the code runs?
 
 Sources: `learnable-programming:512`, `learnable-programming:526`, `papert-beyond-the-cognitive:93`, `mindstorms:4360`
 
@@ -493,7 +493,7 @@ Sources: `google-dataviz:68`, `learnable-programming:67`, `papert-beyond-the-cog
 
 **Why.** Consistency drives familiarity; a reader who has wandered into a strange state and cannot return stops exploring. Structure and hierarchy tell the reader where they are.
 
-**Pattern.** One reset per interactive that restores the pre-set case; the same control for the same kind of parameter throughout; the same color for the same kind of thing; headings that name the rung the reader is on. Undo where the reader edits a model.
+**Pattern.** One reset per interactive that restores the pre-set case; the same control for the same kind of parameter throughout; the same color for the same kind of thing; headings that name the rung the reader is on. Undo where the reader edits a simulation.
 
 **Prevents.** A reader stuck in a state they cannot leave; controls that mean different things in different figures.
 
@@ -537,7 +537,7 @@ Sources: `papert-hard-fun:59`, `fraser-2013-11-12:63`, `fraser-2013-11-12:65`, `
 
 **Why.** The question about a program is not whether it is right but whether it is fixable; learners who see errors as bad erase them and learn nothing, while learners who study the bug understand the system. Debugging is normal.
 
-**Pattern.** Let the reader produce wrong results and keep them on screen beside right ones; give a way to see why (step down, show the state, play the object). Make undo and reset free. Where the model itself can be edited, treat the reader's broken version as a case to explore, not an error to clear.
+**Pattern.** Let the reader produce wrong results and keep them on screen beside right ones; give a way to see why (step down, show the state, play the object). Make undo and reset free. Where the simulation itself can be edited, treat the reader's broken version as a case to explore, not an error to clear.
 
 **Prevents.** An error dialog; a state that resets itself when the reader "gets it wrong"; a page that only shows the right answer.
 
@@ -561,29 +561,29 @@ Sources: `papert-microworlds:88`, `papert-microworlds:96`, `papert-microworlds:1
 
 ### manipulate-intuition-do-not-override-it
 
-**Rule.** When the model contradicts common sense, confront the intuition on its own terms and let the reader move it; never use the formal result to put the intuition down.
+**Rule.** When the simulation contradicts common sense, confront the intuition on its own terms and let the reader move it; never use the formal result to put the intuition down.
 
 **Why.** Using formal reasoning to override intuition is one of the most destructive blocks to learning; the arguments that change minds mobilise the reader's own intuitions (thinner than silk, two bodies or one) rather than citing the equation.
 
 **Pattern.** When a result surprises, do not print the formula. Find the simpler, linear or extreme case where the reader's intuition is right (the square earth), let them see it, then bridge to the surprising case by a sequence the intuition can follow (the octagon, the 1000-gon). Let the reader push the case that contradicts them and watch their own rule fail.
 
-**Prevents.** "Counter-intuitively, the answer is 40 feet"; a page that expects the reader to accept the model against their sense.
+**Prevents.** "Counter-intuitively, the answer is 40 feet"; a page that expects the reader to accept the simulation against their sense.
 
-**Check.** Where does the model contradict common sense, and what does the page do about it other than assert?
+**Check.** Where does the simulation contradict common sense, and what does the page do about it other than assert?
 
 Sources: `mindstorms:5434`, `mindstorms:5466`, `mindstorms:5577`, `papert-epistemological-pluralism:193`
 
 ### ask-for-the-prediction-first
 
-**Rule.** Before the reader moves a control, ask what they expect to happen, and build the first cases so the wrong models readers bring produce a visibly wrong prediction; ask, never lock the control on the answer.
+**Rule.** Before the reader moves a control, ask what they expect to happen, and build the first cases so the wrong mental models readers bring produce a visibly wrong prediction; ask, never lock the control on the answer.
 
-**Why.** Readers arrive with wrong models that survive a correct explanation; students who had passed physics still answered the monkey-and-rock problem by conservation or by levers. A guess committed before the run turns the model's result into a test of the reader's own idea, and catching the misconception early is the win.
+**Why.** Readers arrive with wrong mental models that survive a correct explanation; students who had passed physics still answered the monkey-and-rock problem by conservation or by levers. A guess committed before the run turns the simulation's result into a test of the reader's own idea, and catching the misconception early is the win.
 
-**Pattern.** Name the two or three wrong models a reader is likely to bring. Open with a case where they predict differently from the real one, ask for the reader's prediction (a marker placed, a choice, a number) before the run, and keep the prediction on screen beside the result. Let a reader skip the question; do not hold the controls hostage to it.
+**Pattern.** Name the two or three wrong mental models a reader is likely to bring. Open with a case where they predict differently from the real one, ask for the reader's prediction (a marker placed, a choice, a number) before the run, and keep the prediction on screen beside the result. Let a reader skip the question; do not hold the controls hostage to it.
 
-**Prevents.** An explorable that only ever shows the right model, so a reader with a wrong one watches it and keeps theirs; a prediction gate that locks the page until the reader answers.
+**Prevents.** An explorable that only ever shows the right simulation, so a reader with a wrong one watches it and keeps theirs; a prediction gate that locks the page until the reader answers.
 
-**Check.** What wrong models will readers bring, which case makes each one predict wrongly, and does the page ask for the prediction before showing the result?
+**Check.** What wrong mental models will readers bring, which case makes each one predict wrongly, and does the page ask for the prediction before showing the result?
 
 Sources: `mindstorms:4938`, `communal-science-lab:305`, `ladder-of-abstraction:75`
 
@@ -603,13 +603,13 @@ Sources: `papert-computer-criticism:155`, `papert-computer-criticism:223`, `pape
 
 ### the-product-belongs-to-the-reader
 
-**Rule.** Let the reader make something they can keep, show, and hand on: a snapshot, a variant, a model of their own.
+**Rule.** Let the reader make something they can keep, show, and hand on: a snapshot, a variant, a simulation of their own.
 
 **Why.** Learning goes best while consciously constructing a public entity; a product that belongs to the reader and to real life is what makes them want to talk about it, and an audience that must continue the work has to rebuild it, not admire it.
 
-**Pattern.** Make the reader's state shareable as a link or a snapshot. Let them save a scenario with a name. Where the model is editable, let them export it. Where the argument is contested, let them publish their version beside the author's. A page that can be forked is a page that will be continued.
+**Pattern.** Make the reader's state shareable as a link or a snapshot. Let them save a scenario with a name. Where the simulation is editable, let them export it. Where the argument is contested, let them publish their version beside the author's. A page that can be forked is a page that will be continued.
 
-**Prevents.** An explorable whose every exploration evaporates on reload; a model the reader can adjust but never keep.
+**Prevents.** An explorable whose every exploration evaporates on reload; a simulation the reader can adjust but never keep.
 
 **Check.** What can the reader take away from this page, and could someone else pick it up where they left it?
 

@@ -1,7 +1,7 @@
 # Examples to point at
 
 Named explorables and near-explorables the sources cite or are. Use them to
-show a reader (or a model) what a pattern looks like, not as principle
+show a reader (or an agent) what a pattern looks like, not as principle
 sources: the principles cite the digests.
 
 ## From the corpus
@@ -28,21 +28,40 @@ sources: the principles cite the digests.
   movie as a frame clock.
 
 ## Named by the sources, not in the corpus
-- Ten Brighter Ideas (Victor): the first reactive document, with editable
-  model source and primary sources for every number.
-- Scrubbing Calculator; Interactive Exploration of a Dynamical System
+- [Ten Brighter Ideas](https://worrydream.com/TenBrighterIdeas/) (Victor):
+  the first reactive document, with editable calculation source and primary
+  sources for every number.
+- [Scrubbing Calculator](https://worrydream.com/ScrubbingCalculator/);
+  [Interactive Exploration of a Dynamical System](https://vimeo.com/23839605)
   (Victor): algebra without variables; every variable a plot, every
   parameter a knob.
 - Nielsen's energy-surface and projectile-fan prototypes (videos on the
   [Thought as a Technology](https://cognitivemedium.com/tat/) page).
-- Parable of the Polygons (Case); Distill; Amit Patel; Jack Schaedler;
-  Observable; Nextjournal: the "pedagogical" explorables the 2024
-  postscript distinguishes from the argument form.
-- Resnick's Game of Life explorable on emergence (1996); PLATO (1960);
-  Karl Sims's museum pieces; the FiveThirtyEight / Marshall Project parole
-  explorable (2015); A Slower Speed of Light; PhET simulations.
-- Steven Wittens's Fourier transform; Kasper Peulen's Euclid: the Game
-  (Nielsen's examples of the two heuristics).
-- Etoys, Morphic, HyperCard, Rocky's Boots, Logo, Smalltalk (Learnable
+- [Parable of the Polygons](https://ncase.me/polygons/) (Case);
+  [Distill](https://distill.pub); [Amit Patel](https://www.redblobgames.com);
+  [Jack Schaedler](https://jackschaedler.github.io);
+  [Observable](https://observablehq.com); [Nextjournal](https://nextjournal.com):
+  the "pedagogical" explorables the 2024 postscript distinguishes from the
+  argument form.
+- Resnick's Game of Life explorable on emergence,
+  [Exploring Emergence](https://web.archive.org/web/20251213114741/http://www.playfulinvention.com/emergence/)
+  (1996); [PLATO](https://en.wikipedia.org/wiki/PLATO_(computer_system))
+  (1960); Karl Sims's museum pieces, such as the
+  [Reaction-Diffusion Media Wall](http://www.karlsims.com/rd-exhibit.html);
+  the FiveThirtyEight / Marshall Project parole explorable,
+  [Should Prison Sentences Be Based On Crimes That Haven't Been Committed Yet?](https://web.archive.org/web/20150804195209/http://fivethirtyeight.com/features/prison-reform-risk-assessment/)
+  (2015); [A Slower Speed of Light](http://gamelab.mit.edu/games/a-slower-speed-of-light/);
+  [PhET simulations](https://phet.colorado.edu).
+- Steven Wittens's Fourier transform, in
+  [Tools for Thought](https://acko.net/tv/toolsforthought/); Kasper Peulen's
+  [Euclid: the Game](https://euclidthegame.com) (Nielsen's examples of the
+  two heuristics).
+- [Etoys](https://www.squeakland.org),
+  [Morphic](https://bibliography.selflanguage.org/directness.html),
+  [HyperCard](https://archive.org/details/CC501_hypercard),
+  [Rocky's Boots](https://archive.org/details/Rockys_Boots_1982_Learning_Company),
+  [Logo](https://el.media.mit.edu/logo-foundation/),
+  [Smalltalk](https://worrydream.com/EarlyHistoryOfSmalltalk/) (Learnable
   Programming's great works).
-- Dynamicland / Realtalk: the argument form taken off the screen.
+- [Dynamicland](https://dynamicland.org) / Realtalk: the argument form taken
+  off the screen.
