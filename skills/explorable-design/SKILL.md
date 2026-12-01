@@ -17,7 +17,7 @@ description: >-
 # Explorable design
 
 Guidelines distilled from Bret Victor, Seymour Papert, Michael Nielsen,
-Dynamicland, and Google's and Material's data-visualization guidance,
+Dynamicland, and Google's Material and data-visualization guidance,
 with every principle traced to a located quote.
 The references ship beside this file; paths below are relative to this skill's directory.
 
