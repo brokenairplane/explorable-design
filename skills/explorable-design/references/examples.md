@@ -41,12 +41,14 @@ sources: the principles cite the digests.
   [Distill](https://distill.pub); [Amit Patel](https://www.redblobgames.com);
   [Jack Schaedler](https://jackschaedler.github.io);
   [Observable](https://observablehq.com); [Nextjournal](https://nextjournal.com).
-- Resnick's Game of Life explorable on emergence,
+- [Resnick](https://www.media.mit.edu/people/mres/overview/)'s Game of Life explorable on emergence,
   [Exploring Emergence](https://web.archive.org/web/20251213114741/http://www.playfulinvention.com/emergence/)
-  (1996); [PLATO](https://en.wikipedia.org/wiki/PLATO_(computer_system))
+  (1996) and his paper
+  [Learning About Life](https://web.media.mit.edu/~mres/papers/ALife/ALife.html);
+  [PLATO](https://en.wikipedia.org/wiki/PLATO_(computer_system))
   (1960); Karl Sims's museum pieces, such as the
   [Reaction-Diffusion Media Wall](http://www.karlsims.com/rd-exhibit.html);
-  the FiveThirtyEight parole explorable,
+  the [FiveThirtyEight](https://data.fivethirtyeight.com/) parole explorable,
   [Should Prison Sentences Be Based On Crimes That Haven't Been Committed Yet?](https://web.archive.org/web/20150804195209/http://fivethirtyeight.com/features/prison-reform-risk-assessment/)
   (2015); [A Slower Speed of Light](http://gamelab.mit.edu/games/a-slower-speed-of-light/);
   [PhET simulations](https://phet.colorado.edu).
@@ -63,3 +65,6 @@ sources: the principles cite the digests.
   Programming's great works).
 - [Dynamicland](https://dynamicland.org) / Realtalk: the argument form taken
   off the screen.
+- Guido van Rossum's
+  [Computer Programming for Everybody](https://www.python.org/doc/essays/cp4e/)
+  (1999): Python proposed as a first language for everyone.
