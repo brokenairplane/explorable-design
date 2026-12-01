@@ -1,0 +1,17 @@
+{
+  "name": "brokenairplane",
+  "owner": {
+    "name": "Phil Wagner",
+    "url": "https://github.com/brokenairplane"
+  },
+  "metadata": {
+    "description": "Claude Code plugins from BrokenAirplane: design guidance for explorables and learning."
+  },
+  "plugins": [
+    {
+      "name": "explorable-design",
+      "source": "./",
+      "description": "Design, build or review explorables: explanations where the reader changes a model and watches what follows."
+    }
+  ]
+}
