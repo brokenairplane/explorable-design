@@ -1,7 +1,7 @@
 {
   "name": "explorable-design",
   "displayName": "Explorable Design",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Design, build or review explorables: explanations where the reader changes a simulation and watches what follows. Distilled from Bret Victor, Seymour Papert, Michael Nielsen, Dynamicland and Google's and Material's data-visualization guidance.",
   "author": {
     "name": "Phil Wagner",
@@ -11,5 +11,5 @@
   "repository": "https://github.com/brokenairplane/explorable-design",
   "license": "CC-BY-4.0",
   "keywords": ["explorable", "interactive", "simulation", "education", "visualization", "bret-victor", "papert"],
-  "icon": "./assets/icon.png"
+  "icon": "./.claude-plugin/icon.png"
 }
