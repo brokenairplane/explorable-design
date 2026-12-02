@@ -1,7 +1,7 @@
 # Explorable Design
 
 A Claude Code skill for designing, building and reviewing **explorables**:
-explanations where the reader interacts with a concept rather than passively learn.
+explanations where the reader interacts with a concept rather than passively learning.
 Simply put, "learning through play" ([Explorable Explanations](https://explorabl.es/) 
 by [Nicky Case](https://github.com/ncase) et al.)
 The skill runs when you ask Claude to explain a system, algorithm, simulation,
@@ -9,9 +9,6 @@ mechanism or quantitative argument interactively, or to evaluate opportunities f
 improvement with existing explorables.
 
 This work is distilled from my own work and inspired by fellow creators listed in the [Examples](skills/explorable-design/references/examples.md).
-explanations where the reader changes a simulation and watches what follows. It
-fires when you ask Claude to explain a system, algorithm, simulation,
-mechanism or quantitative argument interactively, or to review such a page.
 
 ## Install
 
