@@ -11,5 +11,4 @@
   "repository": "https://github.com/brokenairplane/explorable-design",
   "license": "CC-BY-4.0",
   "keywords": ["explorable", "interactive", "simulation", "education", "visualization", "bret-victor", "papert"],
-  "icon": "./.claude-plugin/icon.png"
 }
