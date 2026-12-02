@@ -1,8 +1,9 @@
 ---
 name: explorable-design
 description: >-
-  Design, build or review an explorable — any explanation where the reader
-  changes a simulation and watches what follows. Use it whenever someone wants a
+  Build interactive explanations people learn by playing with: change a value,
+  see what happens. Designs, builds and reviews explorables, drawing on Bret
+  Victor, Seymour Papert and Michael Nielsen. Use it whenever someone wants a
   system, algorithm, simulation, mechanism, policy or quantitative argument
   explained interactively, asks for an interactive diagram, figure, chart or
   demo, a reactive document, a simulation for teaching, a microworld or
