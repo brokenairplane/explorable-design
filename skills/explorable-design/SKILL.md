@@ -37,8 +37,8 @@ Work the stages in order; each names the reference to read at that point.
 pattern, failure, check, sources); read a layer when its stage
 comes up rather than the whole file.
 
-**1. Name the system and what the reader holds** (principles, Layer A and
-the "system" stage of `references/checklist.md`).
+**1. Name the mental model** (principles, Layer A and the "Before any
+widget" stage of `references/checklist.md`).
 - Write three lines: what advances (time, steps), what rules it obeys,
   what it is fed. Each becomes a family of controls.
 - Pick the one object the reader will act on and can identify with; give

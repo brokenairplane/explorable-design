@@ -3,7 +3,7 @@
 One question per principle, in the order a build meets them.
 Generated from `principles.yaml`; each item names the principle whose `check` it is.
 
-## Before any widget: the system and the variables
+## Before any widget: the mental model and the variables
 
 - [ ] Name one thing the reader can see here that they could not see on paper. If there is none, why is this interactive? (`representation-is-the-understanding`)
 - [ ] Which representation is this built on: the one in the textbook, or the one an expert draws on a napkin? (`reify-the-hidden-representation`)
