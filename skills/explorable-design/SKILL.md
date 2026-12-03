@@ -37,6 +37,15 @@ Work the stages in order; each names the reference to read at that point.
 pattern, failure, check, sources); read a layer when its stage
 comes up rather than the whole file.
 
+**0. Find what exists.** Before designing, find two or three good
+explorables on the topic: PhET, oPhysics, Walter Fendt, Desmos,
+explorabl.es, Nicky Case, Bret Victor, Google's interactives,
+`references/examples.md`. Load each (if you cannot, say the links are
+unchecked); keep only those that are free, need no
+login and run in a browser. Note what each does well and the gap it leaves.
+Link them in the output and build only what fills a gap; if nothing is
+missing, recommend the existing one instead of building.
+
 **1. Name the mental model** (principles, Layer A and the "Before any
 widget" stage of `references/checklist.md`).
 - Write three lines: what advances (time, steps), what rules it obeys,
