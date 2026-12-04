@@ -17,13 +17,13 @@ claude plugin marketplace add brokenairplane/explorable-design
 claude plugin install explorable-design@brokenairplane
 ```
 
-Not using Claude Code? Two downloads are rebuilt from `main` on every change:
+Not using Claude Code? Two downloads, built from `main` and at most an hour old:
 
 - **Claude (claude.ai or the desktop app):** download
-  [explorable-design.zip](https://github.com/brokenairplane/explorable-design/releases/latest/download/explorable-design.zip)
+  [explorable-design.zip](https://www.brokenairplane.com/downloads/explorable-design.zip)
   and upload it under Customize > Skills.
 - **ChatGPT, Gemini or any chat:** download
-  [explorable-design.md](https://github.com/brokenairplane/explorable-design/releases/latest/download/explorable-design.md),
+  [explorable-design.md](https://www.brokenairplane.com/downloads/explorable-design.md),
   the whole skill in one file, attach it to a chat and say "Follow the skill in this file".
 
 ## What it does
