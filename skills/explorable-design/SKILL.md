@@ -33,7 +33,7 @@ able to see that they could not see on paper, stop and find it.
 ## The procedure
 
 Work the stages in order; each names the reference to read at that point.
-`references/principles.md` holds forty-four principles (rule, why,
+`references/principles.md` holds the principles (rule, why,
 pattern, failure, check, sources); read a layer when its stage
 comes up rather than the whole file.
 
@@ -77,8 +77,13 @@ widget" stage of `references/checklist.md`).
 
 **3. Build** (`references/patterns.md`; Layer C).
 - Target: a single self-contained HTML file, inline JS and SVG, no build
-  step. One shared state object; every view a pure function of it;
-  precompute runs so any scrub renders instantly.
+  step. It must run in a sandboxed iframe (`sandbox="allow-scripts"`): no
+  network requests and no same-origin storage (localStorage, cookies). One
+  shared state object; every view a pure function of it; precompute runs
+  so any scrub renders instantly.
+- At 390 px wide nothing scrolls sideways, and a control and the thing it
+  changes are both in the first screen, with no hero or header block above
+  them.
 - Compute what the reader sees by running the simulation, never by plotting
   the formula about it, so the reader can catch the approximation and the
   tool obeys the world's arithmetic.
@@ -110,6 +115,11 @@ widget" stage of `references/checklist.md`).
   named scenario, an exported simulation.
 
 **5. Review** (`references/checklist.md`, then `references/anti-patterns.md`).
+- Before any checklist item, write three lines from the rendered first
+  screen alone: what problem the page addresses, whether it is one world
+  (one state, every view a function of it), and what a newcomer would say
+  it is about. A gap between those lines and the brief is the first
+  finding. A report that does not open with them is sent back.
 - Walk the checklist in order; each item names its principle. Any "no"
   is a finding with a source behind it.
 - Ask what a reader will most likely do with this in their situation in the

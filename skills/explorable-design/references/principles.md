@@ -113,11 +113,11 @@ Sources: `ladder-of-abstraction:336`, `ladder-of-abstraction:177`, `ladder-of-ab
 
 **Why.** Readers build an abstraction from cases they have manipulated; shown first, the abstraction has nothing to attach to. The fully concrete rung is not a beginner's rung: experts return to it to stay grounded, and concrete thinking is a valid way of knowing, not a stage to leave.
 
-**Pattern.** Open with a single instance of the system running with fixed values for every variable, drawn as the thing itself (the vehicle on its route, the ball in flight, one household's budget), not as a chart of it. Only then offer one control that varies one parameter, and let the reader watch the same instance change. Abstractions (all values at once, trajectories, metrics) come after the reader has a feel for one case, and the concrete case stays reachable from every rung.
+**Pattern.** Open with a single instance of the system running with fixed values for every variable, drawn as the thing itself (the vehicle on its route, the ball in flight, one household's budget), not as a chart of it. Only then offer one control that varies one parameter, and let the reader watch the same instance change. Abstractions (all values at once, trajectories, metrics) come after the reader has a feel for one case, and the concrete case stays reachable from every rung. The first case is a worked example, playing all the way through with every output visible, and no question mark or placeholder stands in for what the system does.
 
 **Prevents.** A slider-covered page where the reader does not know what any slider changes; an aggregate view with no instance under it.
 
-**Check.** Can the reader name what each control changes from the first screen alone, before touching anything?
+**Check.** Can the reader name what each control changes from the first screen alone, before touching anything? Does the first case play through with every output visible? An invariant fails on any "?" or neutral placeholder in the first scenario's first paint.
 
 Sources: `ladder-of-abstraction:33`, `ladder-of-abstraction:364`, `learnable-programming:395`, `papert-epistemological-pluralism:97`
 
@@ -239,11 +239,11 @@ Sources: `explorable-explanations:142`, `simulation-practical-tool:172`, `papert
 
 **Why.** An explanation needs an author to interpret the simulation and provoke the questions; a widget that says "figure it out yourself" guides no attention. The distinction between an explorable and an interactive picture is the guided attention.
 
-**Pattern.** Write the argument as prose the reader could follow without touching anything. Place each interactive example at the point in the argument where its question arises, pre-set to the case the prose is discussing, with an instruction that says what to try and what to notice ("drag this to 8° and watch the first turn"). Offer the discovery, then the freedom.
+**Pattern.** Above the first interactive, say in one visible sentence what goes wrong for the reader and when, in their words ("during a deploy some of your users can get errors; this shows which, and why"), not the mechanism. Write the argument as prose the reader could follow without touching anything. Place each interactive example at the point in the argument where its question arises, pre-set to the case the prose is discussing, with an instruction that says what to try and what to notice ("drag this to 8° and watch the first turn"). Offer the discovery, then the freedom.
 
 **Prevents.** A simulation dropped on the reader with "play with it"; an interactive that answers no question the text asked.
 
-**Check.** For each interactive: what question in the prose does it answer, what is it pre-set to, and what is the reader told to notice?
+**Check.** Quote the visible sentence that tells a newcomer what problem they have. For each interactive: what question in the prose does it answer, what is it pre-set to, and what is the reader told to notice? Judgment-only: owned by the first-read lines that open the stage 5 review.
 
 Sources: `explorable-explanations:163`, `explorable-explanations:90`, `wikipedia-explorable:156`, `papert-turtles-long-slow-trip:191`
 
@@ -253,11 +253,11 @@ Sources: `explorable-explanations:163`, `explorable-explanations:90`, `wikipedia
 
 **Why.** Readers arrive with different depths of interest: the hurried skim, the casual read, the curious adjust, the engaged devise. Forcing interaction loses the first three; interaction should be the way to go deeper, invited by a nudge, not a modal.
 
-**Pattern.** Design the static state first: what the page says when nothing is touched must be a complete, true explanation. Mark what can be touched with a quiet convention (an underline, a color) and say once what the convention means. Keep interactives in place in the flow of the argument rather than in a separate mode. Layer the page so five seconds gives the gist, a minute the shape, and an hour the whole simulation.
+**Pattern.** Design the static state first: what the page says when nothing is touched must be a complete, true explanation. Mark what can be touched with a quiet convention (an underline, a color) and say once what the convention means. Keep interactives in place in the flow of the argument rather than in a separate mode. Layer the page so five seconds gives the gist, a minute the shape, and an hour the whole simulation. Cutting prose has a floor: what the picture can say, the prose need not, but the key, the stakes sentence and the reasons a sighted reader needs stay visible. Text moved into a live region for screen readers is text the sighted reader has lost.
 
 **Prevents.** A page that is blank until clicked; a "start" button; controls that dominate the prose.
 
-**Check.** Read the page without touching it: is the explanation complete? Is anything shouting?
+**Check.** Read the page without touching it: is the explanation complete? Is anything shouting? A word budget is a cap, never a ratchet, and excludes the key and the stakes sentence; an invariant fails when either is missing from the visible page.
 
 Sources: `explorable-explanations:161`, `explorable-explanations:92`, `cdg-research-agenda:395`
 
@@ -459,19 +459,61 @@ Sources: `material-dataviz:243`, `google-dataviz:78`, `cdg-research-agenda:395`
 
 Sources: `material-dataviz:277`, `google-dataviz:48`, `google-dataviz:58`
 
+### widget-matches-the-choice
+
+**Rule.** Pick each control by the kind of choice it offers: an action is a button, a two-state setting is a switch, a one-of-N setting is a segmented control or radio group, and a one-of-N view is a tab list.
+
+**Why.** The widget tells the reader what kind of choice they face before they touch it. A row of buttons that behaves as one-of-N, or a pair of buttons that is really an on/off setting, makes the reader learn by clicking what the control could have shown, and assistive technology announces the wrong thing.
+
+**Pattern.** Make a control table before building: for each choice, what it does (acts once, sets one of two values, sets one of N, switches the view), the widget that matches, and its states. Use the widget's own semantics (a switch role, a radio group, a tab list with its panels) rather than buttons with a pressed state. Use the same widget for the same kind of choice everywhere on the page.
+
+**Prevents.** An exclusive set of options built as independent pressed buttons; an on/off setting built as two buttons; the same kind of choice drawn as a button in one place and a tab in another.
+
+**Check.** For each control, what kind of choice is it, and does its widget say so? A DOM lint fails on a pressed-button group that always has exactly one pressed, and on a two-value pair that is not a switch or a radio group.
+
+Sources: `material-dataviz:272`, `material-dataviz:243`, `google-dataviz:88`
+
+### controls-hold-still
+
+**Rule.** A control keeps its size and position in every state, and nothing the reader is watching moves or resizes because a control changed state, a panel opened or an answer was revealed.
+
+**Why.** The reader's eye and pointer are on the control and the picture. When pressing a button makes it or its neighbors jump, the next click lands on the wrong thing and the motion reads as meaning; when opening a panel shrinks the stage, the change the reader was watching is lost in the reflow.
+
+**Pattern.** Show state with color, border, fill or an icon in space reserved for it, never with a heavier font weight, added text or a prefix that widens the control. Size each control for its widest label in any state. Open panels and reveal answers in space that pushes the page rather than squeezing the stage, and keep the stage's box the same across views and phases. Check it by measuring boxes in every state, because a static screenshot of one state cannot show a jump between two.
+
+**Prevents.** Buttons that grow when pressed and push their neighbors; a label that gains a word when changed; a panel that squeezes the picture the reader was watching.
+
+**Check.** Press, release, focus and change every control, and open every panel: does any control, neighbor or stage box move? An invariant fails when a control's or a sibling's box moves more than 0.5 px between states, or when the stage's box changes across views and phases.
+
+Sources: `google-dataviz:88`, `material-dataviz:278`, `material-dataviz:277`
+
 ### color-with-a-job
 
 **Rule.** Every color does one of four jobs (distinguish, quantify, highlight, mean), highlights are rare, and nothing depends on color alone.
 
 **Why.** Color used without a job becomes noise; too many highlights hinder focus; readers who do not see color differences need shape, texture or a label to carry the meaning.
 
-**Pattern.** Assign each color a job and say it once. Use one highlight color, sparingly, for the thing the prose is talking about right now. Encode categories with shape as well as hue, quantities with position or length as well as lightness. Label marks directly where the chart is simple enough, and drop the legend.
+**Pattern.** Assign each color a job and say it once. Use one highlight color, sparingly, for the thing the prose is talking about right now. Encode categories with shape as well as hue, quantities with position or length as well as lightness. Label marks directly where the chart is simple enough, and drop the legend only when every mark type carries its own label (`every-mark-is-named`).
 
 **Prevents.** A rainbow of series; a highlight everywhere; meaning that vanishes in grayscale.
 
 **Check.** Name the job of each color. Print the page in grayscale: is anything lost?
 
 Sources: `material-dataviz:149`, `material-dataviz:163`, `material-dataviz:168`, `google-dataviz:68`
+
+### every-mark-is-named
+
+**Rule.** Every kind of mark on the screen has a visible name in the view where it appears, at all times, as a direct label or a key. A fix for collisions, a word budget or a concealed answer may move a name, never remove it.
+
+**Why.** A box, a bar or a band the reader cannot name carries no meaning to them, however clear it is to the author. Direct labels serve simple figures and a key serves dense ones, but one of the two is always there; a key that disappears while the reader interacts leaves them decoding by experiment.
+
+**Pattern.** List every mark type the figure draws (each shape, fill, line style and badge) and, for each, where its name is shown in every view and state. Label directly where the label fits; where it cannot fit, or where showing it would give away an answer the reader is asked to find, fall back to a key entry that names the mark without the answer, never to nothing. Keep the key visible while the reader interacts with the figure, including at phone width and with panels open. When a redesign removes a key, list which marks lose their name and where each one gets it back.
+
+**Prevents.** A timeline whose bars and boxes the reader cannot name; a legend removed as clutter, or one that covers only some mark types; labels deleted to fix an overlap or hide an answer, with nothing in their place.
+
+**Check.** List every mark type: where is each one named in this view, and in every state the reader can reach? An invariant in the page's test suite fails on any drawn mark class with no visible name in its view.
+
+Sources: `material-dataviz:232`, `material-dataviz:169`, `material-dataviz:230`, `google-dataviz:38`
 
 ### clarity-of-focus
 
@@ -515,6 +557,20 @@ Sources: `google-dataviz:88`, `google-dataviz:88`, `papert-microworlds:64`
 
 Sources: `material-dataviz:282`, `google-dataviz:48`, `learnable-programming:371`
 
+### designed-at-phone-width
+
+**Rule.** Design the phone layout in the brief, not after the build. At phone width the page never scrolls sideways, the first screen holds a control and the thing it changes, the watched stage fits in half the screen height, nothing scrolls inside it, panels push the page rather than squeeze the picture, and text in the figure stays legible.
+
+**Why.** Many readers meet the page on a phone, where the picture, its key and its controls compete for a narrow screen. A layout adapted after the build shrinks the figure until its text cannot be read, or scrolls it inside itself so the reader loses the thing they were watching.
+
+**Pattern.** Sketch the page at 390 px wide in the brief, beside the desktop sketch. Nothing is wider than the screen, so the page has no horizontal scroll. Put a control and the stage it changes in the first screen, with no hero, title card or header block above them. Keep the stage the reader watches at or under 50vh, with no scrolling inside it; put the key where it stays visible during interaction (above the figure on a phone); open panels below the stage so they push the page down rather than shrinking the picture; keep SVG text at 11 px or more and touch targets large enough to hit.
+
+**Prevents.** A page that scrolls sideways; a header that pushes the interactive below the fold; a figure that shrinks to unreadable text on a phone; a stage that scrolls inside itself; a panel that squeezes the picture; a key pushed off screen while the reader interacts.
+
+**Check.** Is there a 390 px sketch in the brief? At 390 px, is there no horizontal scroll, are a control and what it changes both in the first screen with nothing above them, is the stage at or under 50vh with no inner scroll, does every panel push the page, and is all figure text at least 11 px? An invariant in the page's test suite fails on any of these.
+
+Sources: `material-dataviz:15`, `material-dataviz:230`, `material-dataviz:145`
+
 ## Layer D — The learning stance
 
 ### keep-the-challenge
@@ -523,11 +579,11 @@ Sources: `material-dataviz:282`, `google-dataviz:48`, `learnable-programming:371
 
 **Why.** Everyone likes hard, challenging things matched to them; taking the guts out of the learning to make it engaging leaves nothing. Feedback on educational things asks for the challenge to be removed, and obeying it produces "this is boring".
 
-**Pattern.** State, for each section, what the reader is meant to work out for themselves (why the bundle scatters, where the approximation fails, which release angle is best). Provide the means to work it out (the controls, the step-down) and the question, not the answer. When testers ask for a hint that gives the answer, add a better question instead.
+**Pattern.** State, for each section, what the reader is meant to work out for themselves (why the bundle scatters, where the approximation fails, which release angle is best). Provide the means to work it out (the controls, the step-down) and the question, not the answer. When testers ask for a hint that gives the answer, add a better question instead. Hide only the one consequence the question asks about, never the system's normal behavior, and never on the first case the reader meets.
 
 **Prevents.** An explorable with a "show answer" button; a walkthrough that narrates every discovery before the reader can make it.
 
-**Check.** What does the reader have to work out here that the page does not tell them? Has any hint removed it?
+**Check.** What does the reader have to work out here that the page does not tell them? Has any hint removed it? Is anything hidden that the question does not ask about?
 
 Sources: `papert-hard-fun:59`, `fraser-2013-11-12:63`, `fraser-2013-11-12:65`, `papert-hard-fun:55`
 
@@ -579,7 +635,7 @@ Sources: `mindstorms:5434`, `mindstorms:5466`, `mindstorms:5577`, `papert-episte
 
 **Why.** Readers arrive with wrong mental models that survive a correct explanation; students who had passed physics still answered the monkey-and-rock problem by conservation or by levers. A guess committed before the run turns the simulation's result into a test of the reader's own idea, and catching the misconception early is the win.
 
-**Pattern.** Name the two or three wrong mental models a reader is likely to bring. Open with a case where they predict differently from the real one, ask for the reader's prediction (a marker placed, a choice, a number) before the run, and keep the prediction on screen beside the result. Let a reader skip the question; do not hold the controls hostage to it.
+**Pattern.** Name the two or three wrong mental models a reader is likely to bring. After one case has played through with every output visible, move to a case where they predict differently from the real one, ask for the reader's prediction (a marker placed, a choice, a number) before the run, and keep the prediction on screen beside the result. Let a reader skip the question; do not hold the controls hostage to it.
 
 **Prevents.** An explorable that only ever shows the right simulation, so a reader with a wrong one watches it and keeps theirs; a prediction gate that locks the page until the reader answers.
 
