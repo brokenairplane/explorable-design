@@ -23,8 +23,11 @@ The failures the sources name, each with the principle that prevents it.
   mistaken for an argument whose simulation the reader can rebut (the 2024
   postscript). → `a-calculation-behind-every-number`.
 - **Paper on a screen.** Using the dynamic medium to reproduce the static
-  representation (CDG agenda; Mindstorms ch. 1; media before content). →
-  `representation-is-the-understanding`.
+  representation (CDG agenda; Mindstorms ch. 1; media before content). Its
+  common form is several copies of one figure, each with its own state:
+  before building, count the independent state roots, and more than one is
+  a finding (practice-derived, not in the corpus). →
+  `representation-is-the-understanding`, `one-world-for-novice-and-expert`.
 - **Technocentrism.** Asking whether the explorable "works" as if it were
   the agent; evaluating it apart from who meets it and where (Computer
   Criticism). → `ask-what-people-can-do-with-it`.
@@ -52,6 +55,11 @@ The failures the sources name, each with the principle that prevents it.
   grow out of (Epistemological Pluralism). → `more-than-one-way`.
 - **Chopped by level.** A beginner version and an expert version that
   share nothing (Microworlds). → `one-world-for-novice-and-expert`.
+- **Hidden in the live region.** Prose cut to a word budget until the key,
+  the sentence saying what problem the reader has, or the reason behind a
+  result survives only in an `aria-live` region or a tooltip, where the
+  sighted reader never sees it (practice-derived, not in the corpus). →
+  `reads-as-normal-text`, `every-mark-is-named`.
 - **The disappearing exploration.** State that vanishes on reload; nothing
   the reader can keep or hand on (Dynamic Pictures; the communal lab). →
   `the-product-belongs-to-the-reader`.
