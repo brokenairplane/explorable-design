@@ -1,7 +1,7 @@
 name: Check
 
-# Confirms the skill is uploadable before it merges, and gives `make pr-merge` the CI run it
-# waits for. The checks live inline here on purpose: claude.ai refuses a skill upload that
+# Confirms the skill is uploadable before it merges: main requires `skill`, and GitHub
+# auto-merge waits for it. The checks live inline here on purpose: claude.ai refuses a skill upload that
 # contains scripts from an unapproved developer, so this repository holds no script files.
 on:
   pull_request:
